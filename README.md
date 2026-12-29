@@ -1,3 +1,5 @@
+![Your repeated tasks, done automatically. AI workflows with n8n + Claude Code](banner.png)
+
 # Chiemela Williams
 
 **AI Workflow & Automation Builder** · n8n + Claude Code · Remote, worldwide
@@ -30,4 +32,4 @@ Checks crypto prices every 15 minutes and sends one clear Telegram message when 
 
 Tell me about one task your team repeats every week, and I'll tell you honestly whether it's worth automating.
 
-[Hire me on Contra](https://contra.com/chiemela_williams_0xd0wz19/work) · [Email me](mailto:williamschiemelaod@gmail.com)
+[Hire me on Contra](https://contra.com/chiemela_williams_0xd0wz19/work) · [Follow me on X](https://x.com/ChiemelaBuilds) · [Email me](mailto:williamschiemelaod@gmail.com)

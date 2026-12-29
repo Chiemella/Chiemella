@@ -30,4 +30,4 @@ Checks crypto prices every 15 minutes and sends one clear Telegram message when 
 
 Tell me about one task your team repeats every week, and I'll tell you honestly whether it's worth automating.
 
-[Email me](mailto:williamschiemelaod@gmail.com)
+[Hire me on Contra](https://contra.com/chiemela_williams_0xd0wz19/work) · [Email me](mailto:williamschiemelaod@gmail.com)

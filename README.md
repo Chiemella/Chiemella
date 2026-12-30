@@ -44,4 +44,4 @@ Checks web pages every hour and sends a message showing the words that were adde
 
 Tell me about one task your team repeats every week, and I'll tell you honestly whether it's worth automating.
 
-[Hire me on Upwork](https://www.upwork.com/freelancers/~01b4ae6a78a46443b7) · [Contra](https://contra.com/chiemela_williams_0xd0wz19/work) · [Follow me on X](https://x.com/ChiemelaBuilds) · [Email me](mailto:williamschiemelaod@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/chiemela-williams-444667459) · [Hire me on Upwork](https://www.upwork.com/freelancers/~01b4ae6a78a46443b7) · [Contra](https://contra.com/chiemela_williams_0xd0wz19/work) · [Follow me on X](https://x.com/ChiemelaBuilds) · [Email me](mailto:williamschiemelaod@gmail.com)

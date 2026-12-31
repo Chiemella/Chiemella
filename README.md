@@ -33,6 +33,14 @@ Takes an enquiry, reads the lead's website and drafts a reply. Nothing is emaile
 
 Checks web pages every hour and sends a message showing the words that were added or removed, such as a new price.
 
+**[Order Agent](https://github.com/Chiemella/order-agent)** · n8n, AI agent
+
+Answers "Where is my order?" in a chat. It needs the order number and the matching email before it shows anything, and passes refunds and complaints to a person. Tested with made-up orders.
+
+**[Contact Form with Email Alert](https://github.com/Chiemella/contact-form-email-alert)** · n8n, email
+
+Saves every message in a table first, then emails it to you, so a mail problem doesn't lose a message.
+
 ## Tools
 
 - **Automation:** n8n, Claude Code, Telegram bots, REST APIs
